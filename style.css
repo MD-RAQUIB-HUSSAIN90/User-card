@@ -7,56 +7,53 @@
   display: flex;
   flex-direction: column;
   width: 100%;
-  height: 700px;
-  justify-content: space-around;
+  height: 600px;
+  justify-content: space-between;
   align-items: center;
+  padding-top:20px ;
 }
 
-#forms{
-  padding-top: 10px;
+#forms {
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 80%;
-
 }
-form{
+.form-contents {
   display: flex;
   flex-direction: column;
   justify-content: space-around;
   width: 80%;
-  height:17em ;
-  padding-bottom: 15px
+  height: 17em;
+  padding-bottom: 15px;
 }
-.inner-forms{
+.inner-forms {
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 20%;
- background-color: rgb(67, 64, 64);
+  background-color: rgb(67, 64, 64);
   border-radius: 5%;
   padding-top: 10px;
 }
 
-input{
+input {
   border-radius: 5px;
   height: 1.5rem;
   border: 1px solid rgb(80, 78, 78);
 }
-button{
+button {
   height: 1.5rem;
-  border-radius:5px ;
+  border-radius: 5px;
   border: none;
 }
-.users{
+.users {
   margin-top: 40px;
   display: flex;
-flex-wrap: wrap;
+  flex-wrap: wrap;
   /* justify-content: space-evenly; */
 
   width: 100%;
-
-
 }
 .cards {
   height: 300px;
@@ -92,103 +89,97 @@ small {
   margin-top: -10px;
 }
 
-
 /* ==========================
    Tablet (768px - 1024px)
 ========================== */
 
 @media (max-width: 1024px) {
-
-  .main{
+  .main {
     height: auto;
     padding: 30px 0;
   }
 
-  #forms{
+  #forms {
     width: 100%;
   }
 
-  form{
+  form {
     width: 90%;
   }
 
-  .inner-forms{
+  .inner-forms {
     width: 45%;
   }
 
-  .outer{
+  .outer {
     width: 90%;
     flex-wrap: wrap;
     gap: 20px;
   }
 
-  .cards{
+  .cards {
     width: 250px;
   }
-
 }
-
 
 /* ==========================
    Mobile (up to 767px)
 ========================== */
 
-@media (max-width: 767px){
-
-  .main{
+@media (max-width: 767px) {
+  .main {
     height: auto;
     padding: 20px 10px;
   }
 
-  #forms{
+  #forms {
     width: 100%;
   }
 
-  form{
+  form {
     width: 100%;
   }
 
-  .inner-forms{
+  .inner-forms {
     width: 95%;
     padding: 15px;
   }
 
   input,
-  button{
+  button {
     width: 100%;
   }
 
-  .outer{
+  .outer {
     width: 100%;
     flex-direction: column;
     align-items: center;
     gap: 20px;
   }
 
-  .cards{
+  .cards {
     width: 90%;
     max-width: 300px;
   }
 
-  img{
+  img {
     width: 120px;
     height: 120px;
   }
 
-  h3{
+  h3 {
     font-size: 1.2rem;
     text-align: center;
   }
 
-  h5{
+  h5 {
     font-size: 0.9rem;
     text-align: center;
   }
 
-  small{
+  small {
     width: 90%;
     text-align: center;
     line-height: 1.4;
   }
-
 }
