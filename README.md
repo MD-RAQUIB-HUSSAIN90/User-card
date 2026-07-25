@@ -95,8 +95,8 @@ This project helped me practice:
 
 **MD Raquib Hussain**
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
+- GitHub:https://github.com/MD-RAQUIB-HUSSAIN90
+- LinkedIn: www.linkedin.com/in/ md-raquib-hussain
 
 ---
 
