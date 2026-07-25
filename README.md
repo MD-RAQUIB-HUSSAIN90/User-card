@@ -1,7 +1,7 @@
 # 👥 User Management System
 
 
-<h3> Live Link :-  https://md-raquib-hussain90.github.io/User-card/</h3>
+<h3> Live Link :- https://md-raquib-hussain90.github.io/User-Management-System/</h3>
 A responsive User Management System built using **HTML**, **CSS**, and **Vanilla JavaScript**. This project allows users to add profile information through a form and dynamically displays user cards using DOM manipulation.
 
 ---
